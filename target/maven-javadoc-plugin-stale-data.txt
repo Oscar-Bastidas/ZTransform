@@ -1,0 +1,58 @@
+@options
+@packages
+-classpath
+'/data/data/com.termux/files/home/.m2/repository/com/github/psambit9791/jdsp/3.1.0/jdsp-3.1.0.jar:/data/data/com.termux/files/home/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/data/data/com.termux/files/home/.m2/repository/gov/nist/math/jama/1.0.3/jama-1.0.3.jar:/data/data/com.termux/files/home/.m2/repository/org/mariadb/jdbc/mariadb-java-client/2.1.2/mariadb-java-client-2.1.2.jar:/data/data/com.termux/files/home/.m2/repository/org/knowm/xchart/xchart/3.8.1/xchart-3.8.1.jar:/data/data/com.termux/files/home/.m2/repository/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13.jar:/data/data/com.termux/files/home/.m2/repository/de/rototor/pdfbox/graphics2d/0.32/graphics2d-0.32.jar:/data/data/com.termux/files/home/.m2/repository/org/apache/pdfbox/pdfbox/2.0.24/pdfbox-2.0.24.jar:/data/data/com.termux/files/home/.m2/repository/org/apache/pdfbox/fontbox/2.0.24/fontbox-2.0.24.jar:/data/data/com.termux/files/home/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/data/data/com.termux/files/home/.m2/repository/com/madgag/animated-gif-lib/1.4/animated-gif-lib-1.4.jar:/data/data/com.termux/files/home/.m2/repository/ca/umontreal/iro/simul/ssj/3.3.1/ssj-3.3.1.jar:/data/data/com.termux/files/home/.m2/repository/uk/me/berndporr/iirj/1.5/iirj-1.5.jar:/data/data/com.termux/files/home/.m2/repository/com/github/psambit9791/wavfile/0.1/wavfile-0.1.jar'
+-encoding
+'UTF-8'
+-protected
+-sourcepath
+'/storage/emulated/0/Download/ZTransform_code/src/main/java:/storage/emulated/0/Download/ZTransform_code/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/storage/emulated/0/Download/ZTransform_code/target/apidocs'
+-docencoding
+'UTF-8'
+-Xdoclint:all,-missing
+-doctitle
+'Ztransform 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Ztransform 1.0-SNAPSHOT API'
+program
+/data/data/com.termux/files/home/.m2/repository/com/github/psambit9791/jdsp/3.1.0/jdsp-3.1.0.jar = 1730026941000
+/data/data/com.termux/files/home/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar = 1458236108000
+/data/data/com.termux/files/home/.m2/repository/gov/nist/math/jama/1.0.3/jama-1.0.3.jar = 1371427436000
+/data/data/com.termux/files/home/.m2/repository/org/mariadb/jdbc/mariadb-java-client/2.1.2/mariadb-java-client-2.1.2.jar = 1506286403000
+/data/data/com.termux/files/home/.m2/repository/org/knowm/xchart/xchart/3.8.1/xchart-3.8.1.jar = 1628512717000
+/data/data/com.termux/files/home/.m2/repository/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13.jar = 1502217361000
+/data/data/com.termux/files/home/.m2/repository/de/rototor/pdfbox/graphics2d/0.32/graphics2d-0.32.jar = 1623779852000
+/data/data/com.termux/files/home/.m2/repository/org/apache/pdfbox/pdfbox/2.0.24/pdfbox-2.0.24.jar = 1623080087000
+/data/data/com.termux/files/home/.m2/repository/org/apache/pdfbox/fontbox/2.0.24/fontbox-2.0.24.jar = 1623079996000
+/data/data/com.termux/files/home/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar = 1404583945000
+/data/data/com.termux/files/home/.m2/repository/com/madgag/animated-gif-lib/1.4/animated-gif-lib-1.4.jar = 1499375540000
+/data/data/com.termux/files/home/.m2/repository/ca/umontreal/iro/simul/ssj/3.3.1/ssj-3.3.1.jar = 1539719437000
+/data/data/com.termux/files/home/.m2/repository/uk/me/berndporr/iirj/1.5/iirj-1.5.jar = 1640558383000
+/data/data/com.termux/files/home/.m2/repository/com/github/psambit9791/wavfile/0.1/wavfile-0.1.jar = 1599924441000
+/storage/emulated/0/Download/ZTransform_code/src/main/java = 1733697140000
+/storage/emulated/0/Download/ZTransform_code/target/generated-sources/annotations = 1773621235971
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/element-list = 1773621294941
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/overview-tree.html = 1773621295221
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/allclasses-index.html = 1773621295331
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/allpackages-index.html = 1773621295351
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/module-search-index.js = 1773621295351
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/package-search-index.js = 1773621295361
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/type-search-index.js = 1773621295361
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/member-search-index.js = 1773621295361
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/tag-search-index.js = 1773621295361
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/index-all.html = 1773621295441
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/index.html = 1773621295451
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/help-doc.html = 1773621295491
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/stylesheet.css = 1773621295511
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/script.js = 1773621295511
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/search.js = 1773621295541
+/storage/emulated/0/Download/ZTransform_code/target/apidocs/jquery-ui.overrides.css = 1773621295561
